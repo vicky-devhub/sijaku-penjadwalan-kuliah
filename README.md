@@ -132,4 +132,4 @@ Daftar lengkap ada di [`docs/KEAMANAN_DAN_DEPLOY.md`](docs/KEAMANAN_DAN_DEPLOY.m
 
 ## Lisensi
 
-Belum ditetapkan. Tentukan lisensi (misalnya MIT) dan tambahkan berkas `LICENSE` sebelum repositori dipublikasikan. Tanpa lisensi, pihak lain tidak memiliki izin untuk memakai ulang kode ini.
+Dilisensikan di bawah [PolyForm Noncommercial 1.0.0](LICENSE): boleh disalin, dipakai, dan diubah untuk tujuan nonkomersial; tidak boleh dijual atau dipakai secara komersial. Lihat berkas LICENSE.
