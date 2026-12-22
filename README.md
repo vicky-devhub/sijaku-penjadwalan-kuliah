@@ -38,7 +38,7 @@ Aplikasi web untuk menyusun, memeriksa, mempublikasikan, dan memantau jadwal per
 ## Instalasi (lingkungan lokal)
 
 ```bash
-git clone https://github.com/USERNAME/sijaku-penjadwalan-kuliah.git
+git clone https://github.com/vicky-devhub/sijaku-penjadwalan-kuliah.git
 cd sijaku-penjadwalan-kuliah
 
 composer install
